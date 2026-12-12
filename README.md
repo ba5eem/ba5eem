@@ -19,7 +19,12 @@
 
 #### What I'm running now: [Cyclebyte](https://cyclebyte.dev)
 
-[Nouri](https://nouri.cyclebyte.dev) · [Matchroom](https://matchroom.cyclebyte.dev) · [Workshop](https://workshop.cyclebyte.dev) · [Conspectus](https://conspectus.cyclebyte.dev) · [Spectavi](https://spectavi.cyclebyte.dev) · [Design Lab](https://design-lab.cyclebyte.dev) · [Elevé](https://eleve.cyclebyte.dev)
+<table>
+<tr><td width="50%" valign="top"><a href="https://nouri.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/nouri.jpg" alt="Nouri" width="100%"></a><br><b><a href="https://nouri.cyclebyte.dev">Nouri</a></b><br><sub>Food journal for iPhone</sub></td><td width="50%" valign="top"><a href="https://matchroom.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/matchroom.jpg" alt="Matchroom" width="100%"></a><br><b><a href="https://matchroom.cyclebyte.dev">Matchroom</a></b><br><sub>Backgammon for iPhone · App Store</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://workshop.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/workshop.jpg" alt="Workshop" width="100%"></a><br><b><a href="https://workshop.cyclebyte.dev">Workshop</a></b><br><sub>Chain-reaction puzzle game</sub></td><td width="50%" valign="top"><a href="https://conspectus.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/conspectus.jpg" alt="Conspectus" width="100%"></a><br><b><a href="https://conspectus.cyclebyte.dev">Conspectus</a></b><br><sub>IoT research infrastructure · App Store</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://spectavi.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/spectavi.jpg" alt="Spectavi" width="100%"></a><br><b><a href="https://spectavi.cyclebyte.dev">Spectavi</a></b><br><sub>Ship radio to AR</sub></td><td width="50%" valign="top"><a href="https://design-lab.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/design-lab.jpg" alt="Design Lab" width="100%"></a><br><b><a href="https://design-lab.cyclebyte.dev">Design Lab</a></b><br><sub>Website design collection</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://eleve.cyclebyte.dev"><img src="https://raw.githubusercontent.com/ba5eem/baseem.dev/main/site/img/eleve.jpg" alt="Elevé" width="100%"></a><br><b><a href="https://eleve.cyclebyte.dev">Elevé</a></b><br><sub>Resume tailor</sub></td></tr>
+</table>
 
 Seven live products, including two iOS apps on the App Store.
 
