@@ -1,6 +1,6 @@
 ### Hi, I'm Baseem 👋
 
-**Senior Software & Platform Engineer.** I build the platforms research runs on, from Kubernetes and Azure infrastructure to Node and React apps in production. I've been a software engineer since 2017 and writing code for the web since 2002.
+**Senior Software & Platform Engineer.** I build the platforms research runs on, from Kubernetes and Azure infrastructure to Node and React apps in production. 9 years of experience.
 
 🟢 **Open to work**: senior software, platform or DevOps roles · remote (overlaps US hours) · US citizen, no sponsorship needed
 
