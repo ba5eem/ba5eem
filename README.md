@@ -13,7 +13,7 @@
 - 🔭 Made the **UKIRT telescope** remote-operable by unifying legacy C/C++, Java, Perl and PHP into Docker Swarm microservices ([case study](https://baseem.dev/project.html))
 - ☸️ Moved an **HPC portal to multi-tenant Kubernetes** and set the Ansible and CI/CD standards (UH ARL / MHPCC)
 - ⚡ **Azure automation** freed 15% of a team's monthly work; one-click VM templates cut setup time by 50%
-- 🤖 Built **GenAI automation** and co-wrote AI/LLM curriculum for Microsoft LEAP
+- 💻 Built **software automation** and wrote software development & automation curriculum for Microsoft LEAP
 - 🦠 Built **COVID-19 forecasting tools** with Hawaiʻi's pandemic modeling group ([UH News](https://tinyurl.com/forecastapp))
 - 📄 Published in **IEEE**: *Reconfigurable Packages for Low Cost Sensor Prototyping* (2020)
 
